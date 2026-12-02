@@ -21,6 +21,7 @@ public class ConexionBD {
              Statement st = con.createStatement()) {
         
 
+                
             st.execute("CREATE TABLE IF NOT EXISTS productos ("
                     + "id INTEGER PRIMARY KEY AUTOINCREMENT, "
                     + "nombre TEXT, precio REAL, tipo TEXT)");
